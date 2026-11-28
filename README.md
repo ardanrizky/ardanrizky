@@ -14,8 +14,9 @@ I develop practical data solutions—ranging from exploratory data analysis and 
   [Link: Intervyou.AI](https://intervyouai-production.up.railway.app/login)
 
 - **[NadiKampus](https://github.com/ardanrizky/Nadi-Kampus-)**  
-  An institutional student analytics platform designed to segment psychosocial and academic risk profiles using K-Means Clustering (k=4), interactive 2D PCA dimensionality reduction, and a high-performance FastAPI backend.  
-  *Stack: Python, FastAPI, K-Means, PCA, Scikit-Learn, JavaScript*
+  An institutional student analytics platform and executive dashboard designed to map psychosocial & academic wellbeing profiles, extract student feedback sentiment using NLP, and support data-driven campus interventions.  
+  *Stack: Python, NLP, Scikit-Learn, JavaScript, HTML5/CSS3, Vercel*  
+  [Link: NadiKampus](https://nadi-kampus.vercel.app/)
 
 - **[PanganTrack](https://github.com/nicolausprima/PanganTrack)**  
   A food commodity monitoring and price prediction system engineered to forecast agricultural price trends and provide data-driven market insights through machine learning pipelines and FastAPI services.  
